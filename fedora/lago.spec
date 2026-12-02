@@ -12,7 +12,6 @@ BuildRequires:  meson
 BuildRequires:  gcc
 BuildRequires:  vala
 BuildRequires:  pkgconfig(glib-2.0)
-BuildRequires:  pkgconfig(json-glib-1.0)
 
 
 %description
@@ -36,5 +35,5 @@ Lists and dismisses desktop notifications held by rofication-daemon
 %files -f lago.files
 
 %changelog
-* Fri Nov 20 2026 Joseph Moon <joemoonmeta@meta.com> - 0.2.0-3
+* Wed Dec 02 2026 Joseph Moon <joemoonmeta@meta.com> - 0.2.0-3
 - Initial Fedora packaging generated from debian/ (Regolith Fedora POC)
