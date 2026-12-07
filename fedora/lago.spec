@@ -25,6 +25,9 @@ Lists and dismisses desktop notifications held by rofication-daemon
 %set_build_flags
 %make_build -f fedora/Makefile build MESON_FLAGS="--buildtype=plain"
 
+%check
+make -f fedora/Makefile check
+
 %install
 %make_install -f fedora/Makefile PREFIX=%{_prefix} LIBDIR=%{_libdir} SYSCONFDIR=%{_sysconfdir}
 # single-binary compiled package: own everything the build installed
@@ -35,5 +38,5 @@ Lists and dismisses desktop notifications held by rofication-daemon
 %files -f lago.files
 
 %changelog
-* Wed Dec 02 2026 Joseph Moon <joemoonmeta@meta.com> - 0.2.0-3
+* Mon Dec 07 2026 Joseph Moon <joemoonmeta@meta.com> - 0.2.0-3
 - Initial Fedora packaging generated from debian/ (Regolith Fedora POC)
