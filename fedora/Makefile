@@ -27,7 +27,7 @@ build:
 
 .PHONY: check
 check:
-	@echo 'no upstream tests'
+	meson test -C $(BUILDDIR) --print-errorlogs
 
 .PHONY: install-stage
 install-stage:
