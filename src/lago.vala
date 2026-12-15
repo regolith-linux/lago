@@ -40,7 +40,7 @@ namespace Lago {
         }
 
         if (show_version) {
-            print ("lago 0.1.0 (C) 2021 Ken Gilmer\n");
+            print ("lago %s (C) 2021 Ken Gilmer\n", Constants.VERSION);
             return 0;
         }
 
