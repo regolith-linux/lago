@@ -1,3 +1,21 @@
+lago (0.2.1-1) focal; urgency=medium
+
+  [ rego-port-bot ]
+  * fix: read whole replies, time out, and report failures on one line
+  * fix: end quietly by SIGPIPE when nothing reads the output
+
+  [ Joseph Moon ]
+  * fedora: add generated Makefile with DESTDIR-aware install targets
+  * fedora: add generated RPM spec and COPR build entry point
+  * fix: report the package version in lago -v
+  * fedora: build with Packit (PR checks, unstable on push, testing on release)
+
+  [ Carlos Fernandez ]
+  * fedora: regenerate packaging from debian/ at upstream main 57ccba2
+  * fedora: regenerate packaging with the updated generator
+
+ -- Regolith Linux <regolith.linux@gmail.com>  Wed, 30 Dec 2026 08:40:05 -0800
+
 lago (0.2.0-3) focal; urgency=medium
 
   [ rego-port-bot ]
